@@ -1,3 +1,5 @@
+## Adding Maintainers
+
 We want many people to become maintainer. If you are asking yourself whether you should become a maintainer, the answer is probably yes. 
 
 A new maintainer needs to be [proposed by an existing maintainer and voted on](https://github.com/vega/.github/blob/main/project-docs/GOVERNANCE.md#maintainers). Here is a template for Slack an existing maintainer might use to propose adding someone.
